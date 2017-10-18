@@ -1,3 +1,0 @@
-Japanese
-
-English
