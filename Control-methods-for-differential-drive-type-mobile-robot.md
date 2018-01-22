@@ -57,11 +57,25 @@ We can utilize known path-finding algorithms such as the Dijkstra's algorithm wh
 
 ## 2.5. Example software for autonomous navigation
 
+By modularizing each function introduced in Sec. 2.2 to 2.4 and combining these modules, we can configure software for the differential drive type robot which can autonomously plan and follow a path to a goal point given by the human user.
+Like this software, to combine simple software modules is a common approach in robotic development to realize an advanced function.
+
 [[https://github.com/yoshito-n-students/j2_textbook/blob/master/figs/node_graph_small.png]]
 
 **Fig. 2. Autonomous navigation software for this experiment**
 
 # 3. Experiment setup
+The experiment devices consists of a mobile robot [2] and a laptop PC which runs an user interface software.
+The robot and the laptop are connected via wireless LAN.
+
+The left and right wheels of the robot are independently driven by DC motors.
+Each DC motor is equipped with rotary-encoders to measure the rotational speed of a wheel which is required in the kinematics calculation.
+Also, because a feedback control for the rotational speed of the wheel is implemented in the firmware of the motor driver, the robot can realize the reference rotational velocity of wheels.
+In this experiment, we use two servo-motors each of which consists of a  motor, encoder, and motor driver.
+
+The left and right servo-motors are wired to a single board computer (SBC) via an interface board.
+The OS of SBC is Ubuntu Linux and a middleware installed in SBC is ROS Kinetic [3].
+The SBC runs the motor interface software module introduced as the lowest layer in Fig. 2.
 
 # 4. Exercises
 ## Ex.1. Inverse kinematics
