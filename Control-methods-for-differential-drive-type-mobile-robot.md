@@ -77,6 +77,10 @@ The left and right servo-motors are wired to a single board computer (SBC) via a
 The OS of SBC is Ubuntu Linux and a middleware installed in SBC is ROS Kinetic [3].
 The SBC runs the motor interface software module introduced as the lowest layer in Fig. 2.
 
+[[https://github.com/yoshito-n-students/j2_textbook/blob/master/figs/turtlebot3_small.png]]
+
+**Fig. 3. Configuration of mobile robot (edited an image in [2])**
+
 # 4. Exercises
 ## Ex.1. Inverse kinematics
 ## Ex.2. Kinematics and odometry
