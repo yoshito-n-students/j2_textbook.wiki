@@ -94,3 +94,6 @@ The SBC runs the motor interface software module introduced as the lowest layer 
 ## Asg.4
 
 # Reference
+1. S.Iida, and S.Yuta, “Vehicle Command System and Trajectory Control for Autonomous Mobile Robots,” Proc. of Intl. Workshop on Intelligent Robots and Systems, 1999
+1. TurtleBot3 Official Wiki, https://turtlebot3.readthedocs.io
+1. ROS Wiki: Documentation, http://wiki.ros.org/
