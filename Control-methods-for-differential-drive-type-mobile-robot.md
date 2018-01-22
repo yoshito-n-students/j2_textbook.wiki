@@ -36,6 +36,21 @@ The path following control determines the reference value of the robot angular v
 
 ## 2.4. Costmap and path planning
 
+If we notify the goal point and give environmental information to the robot, the robot can plan the path to the given goal point by itself.
+In addition, if the robot is able to follow the planned path, the robot can reach the goal point by autonomously following the path.
+
+One typical method to represent environmental information required in the path planning is "costmap."
+The costmap represents a space as grids, and stores a numerical score to each grid.
+The score represents the difficulty to place the robot's center on the grid (greater score means greater difficultly).
+For example, we can set scores to grids on the basis of the following rules.
+
+* Infinite score to girds which contains an obstacle
+* Infinite score to grids which close to the obstacle and must cause collision with it
+* Positive score to other grids according to navigation difficulty or priority
+
+Once the costmap is given, the robot can plan a reasonable path to the goal point by finding a path which minimize the sum of scores along it.
+We can utilize known path-finding algorithms such as the Dijkstra's algorithm which can guarantee to find a path with the minimum score, or the A* algorithm which can find a path with low score in shorter time.
+
 [[https://github.com/yoshito-n-students/j2_textbook/blob/master/figs/costmap_example_small.png]]
 
 **Fig. 1. Costmap and path planning**
