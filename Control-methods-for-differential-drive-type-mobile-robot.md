@@ -1,4 +1,6 @@
 # 1. Goal of this experiment
+To understand principle behind autonomous navigation of a differential drive type robot.
+Also, to get familiar with actual development of the robot by building software and navigate the autonomous robot.
 
 # 2. Basic knowledge
 ## 2.1. Differential drive type
