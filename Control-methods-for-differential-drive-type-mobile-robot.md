@@ -28,19 +28,23 @@ Although odometry is not so accurate because it does not consider slip between t
 
 ## 2.3. Path following control
 
+If we implement the kinematics and odometry to estimate the robot pose, and the inverse kinematics to accept the reference value of the robot velocity, we can navigate the robot along a reference path.
+One typical control method for navigation is "path following control" [1].
+The path following control determines the reference value of the robot angular velocity to reduce the angular and Euclidean difference between the path and the robot.
+
 [[https://github.com/yoshito-n-students/j2_textbook/blob/master/figs/path_following_control.gif]]
 
 ## 2.4. Costmap and path planning
 
 [[https://github.com/yoshito-n-students/j2_textbook/blob/master/figs/costmap_example_small.png]]
 
-** Fig. 1. Costmap and path planning **
+**Fig. 1. Costmap and path planning**
 
 ## 2.5. Example software for autonomous navigation
 
 [[https://github.com/yoshito-n-students/j2_textbook/blob/master/figs/node_graph_small.png]]
 
-** Fig. 2. Autonomous navigation software for this experiment **
+**Fig. 2. Autonomous navigation software for this experiment**
 
 # 3. Experiment setup
 
