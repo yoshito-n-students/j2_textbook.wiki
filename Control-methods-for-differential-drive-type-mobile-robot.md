@@ -12,9 +12,35 @@ The mobile robot used in this experiment has two drive wheels, each of which is 
 However, it has disadvantage such as the stability on straight-traveling.
 
 ## 2.2. Kinematics
+To control the motion of the mobile robot, the control reference would be the velocity of the robot.
+On the other hand, the rotation of the wheels is actually required to move the robot. 
+Therefore, the control of the mobile robot must contain a model of relationship between the velocity of the robot and the rotational velocity of the wheels. To describe the former by using the latter is called "forward kinematics" or simply "kinematics," and to describe the latter by using the former is called "inverse kinematics."
+
+We can describe the (forward) kinematics of the differential drive type robot by the following equations.
+
+[[https://github.com/yoshito-n-students/j2_textbook/blob/master/figs/kinematics.gif]]
+
+Furthermore, we can estimate the pose (position and orientation) of the robot by integrating the robot velocity.
+This integration is called "odometry."
+Although odometry is not so accurate because it does not consider slip between the wheels and the ground, it is widely used as a basic position estimation method for mobile robots.
+
+[[https://github.com/yoshito-n-students/j2_textbook/blob/master/figs/odometry.gif]]
+
 ## 2.3. Path following control
+
+[[https://github.com/yoshito-n-students/j2_textbook/blob/master/figs/path_following_control.gif]]
+
 ## 2.4. Costmap and path planning
+
+[[https://github.com/yoshito-n-students/j2_textbook/blob/master/figs/costmap_example_small.png]]
+
+** Fig. 1. Costmap and path planning **
+
 ## 2.5. Example software for autonomous navigation
+
+[[https://github.com/yoshito-n-students/j2_textbook/blob/master/figs/node_graph_small.png]]
+
+** Fig. 2. Autonomous navigation software for this experiment **
 
 # 3. Experiment setup
 
