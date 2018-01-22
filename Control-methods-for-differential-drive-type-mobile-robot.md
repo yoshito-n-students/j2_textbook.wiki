@@ -40,16 +40,16 @@ If we notify the goal point and give environmental information to the robot, the
 In addition, if the robot is able to follow the planned path, the robot can reach the goal point by autonomously following the path.
 
 One typical method to represent environmental information required in the path planning is "costmap."
-The costmap represents a space as grids, and stores a numerical score to each grid.
-The score represents the difficulty to place the robot's center on the grid (greater score means greater difficultly).
-For example, we can set scores to grids on the basis of the following rules.
+The costmap represents a space as grids, and stores a numerical score (cost) to each grid.
+The cost represents the difficulty to place the robot's center on the grid (greater cost means greater difficultly).
+For example, we can set costs to grids on the basis of the following rules.
 
-* Infinite score to girds which contains an obstacle
-* Infinite score to grids which close to the obstacle and must cause collision with it
-* Positive score to other grids according to navigation difficulty or priority
+* Infinite cost to girds which contains an obstacle
+* Infinite cost to grids which close to the obstacle and must cause collision with it
+* Positive cost to other grids according to navigation difficulty or priority
 
-Once the costmap is given, the robot can plan a reasonable path to the goal point by finding a path which minimize the sum of scores along it.
-We can utilize known path-finding algorithms such as the Dijkstra's algorithm which can guarantee to find a path with the minimum score, or the A* algorithm which can find a path with low score in shorter time.
+Once the costmap is given, the robot can plan a reasonable path to the goal point by finding a path which minimize the sum of costs along it.
+We can utilize known path-finding algorithms such as the Dijkstra's algorithm which can guarantee to find a path with the minimum costs, or the A* algorithm which can find a path with low costs in shorter time.
 
 [[https://github.com/yoshito-n-students/j2_textbook/blob/master/figs/costmap_example_small.png]]
 
@@ -83,9 +83,17 @@ The SBC runs the motor interface software module introduced as the lowest layer 
 
 # 4. Exercises
 ## Ex.1. Inverse kinematics
+Build a program which calculates wheel rotational velocity which realizes the desired value of the robot velocity by the inverse kinematics calculation. Also, configure a teleoperation system for the robot by combining your program and another software which generates the desired robot speed according to the joystick input.
+
 ## Ex.2. Kinematics and odometry
+Build a program which calculates robot velocity from the actual wheel speed by the kinematics calculation. Also, build a program which calculates robot position and orientation by integrating the robot velocity by odometry calculation. Finally, configure a pose estimation system by combining your program and another software which visualize the estimated pose.
+
 ## Ex.3. Path following
+Tune the gains of the path following control and navigate the robot along a given path. Also, try improper gains and observe the robot motion.
+
 ## Ex.4. Costmap and path planning
+Build a program which set costs on a known map. Also, try several cost-setting policies and navigate the robot along (1)
+ a shortest path, (2) a path apart from walls as much as possible, and (3) a path passing a corridor rather than rooms.
 
 # 5. Assignments
 ## Asg.1
