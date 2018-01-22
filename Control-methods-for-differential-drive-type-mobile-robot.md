@@ -97,9 +97,16 @@ Build a program which set costs on a known map. Also, try several cost-setting p
 
 # 5. Assignments
 ## Asg.1
+Because the robot pose estimation by the kinematics and odometry assumes perfect grip between the wheels and ground, it is likely to produce estimation error when slip happens. To solve this problem, propose (1) slip estimation method, or (2) alternative position estimation method. Also, for (1), introduce the type of sensor(s) you use and its model number, and discuss the accuracy of slip estimation expected from the sensor specs. For (2), introduce the type of sensor(s) you use and details of position estimation method.
+
 ## Asg.2
+Compare kinematics (forward and inverse) of the differential drive type robot and robot arm (manipulator), and emphasize their difference.
+
 ## Asg.3
+Compare the differential drive type vehicle and a car-like vehicle, emphasizing their advantage and disadvantage.
+
 ## Asg.4
+The differential drive mechanism can be considered as "non-holonomic" mechanism. On the other hand, there is "holonomic" mechanism. Introduce their definition and difference.
 
 # Reference
 1. S.Iida, and S.Yuta, “Vehicle Command System and Trajectory Control for Autonomous Mobile Robots,” Proc. of Intl. Workshop on Intelligent Robots and Systems, 1999
