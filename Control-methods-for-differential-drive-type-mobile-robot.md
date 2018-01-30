@@ -110,5 +110,5 @@ The differential drive mechanism can be considered as "non-holonomic" mechanism.
 
 # Reference
 1. S.Iida, and S.Yuta, “Vehicle Command System and Trajectory Control for Autonomous Mobile Robots,” Proc. of Intl. Workshop on Intelligent Robots and Systems, 1999
-1. TurtleBot3 Official Wiki, https://turtlebot3.readthedocs.io
+1. TurtleBot3 Official Wiki, http://emanual.robotis.com/docs/en/platform/turtlebot3/overview/
 1. ROS Wiki: Documentation, http://wiki.ros.org/
